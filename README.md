@@ -6,14 +6,14 @@
 
 **AI Product Manager · Technical PM · CSIE M.S.**
 
-6–7 years in engineering and project delivery, spanning display firmware and healthcare AI. I connect technical decisions, human workflows, and governance to help AI products reach real-world use.
+6–7 years in engineering and project delivery, spanning display firmware and healthcare AI. At Cathay General Hospital's AI Center I'm the technical lead on clinical GenAI projects, partnered with a quality-management colleague who works with the clinical teams.
 
 [Portfolio](https://deyrk-0306.github.io/ai-pm-portfolio/) · [Live demo](https://deyrk-0306.github.io/ai-pm-portfolio/prompt-version-diff-tracker/) · [Contact](mailto:a510286@gmail.com)
 
 #### Selected work
 
-- [Voice-to-Form](https://github.com/Deyrk-0306/ai-pm-portfolio/blob/main/case-studies/voice-to-form-agent.md) — On-premise speech-to-form product planning, architecture decisions, and human review.
-- [Clinical Coding RAG](https://github.com/Deyrk-0306/ai-pm-portfolio/blob/main/case-studies/clinical-coding-rag.md) — Domain retrieval, prompt iteration, and evaluation boundaries.
+- [Voice-to-Form (SDM)](https://github.com/Deyrk-0306/ai-pm-portfolio/blob/main/case-studies/voice-to-form-agent.md) — On-prem speech-to-form workstation. I interviewed 10 case managers; the team cut each case from 40–60 min to under 5 min (user feedback).
+- [Clinical record audit](https://github.com/Deyrk-0306/ai-pm-portfolio/blob/main/case-studies/high-compliance-audit-agent.md) — Five prompt versions, a 450-record blind run and three-way routing to human review. Its [early RAG version](https://github.com/Deyrk-0306/ai-pm-portfolio/blob/main/case-studies/clinical-coding-rag.md) is documented too.
 - [Prompt Diff Tracker](https://deyrk-0306.github.io/ai-pm-portfolio/prompt-version-diff-tracker/) — Browser-based prompt comparison and evaluation metric records.
 - [Enterprise AI PM Playbook](https://github.com/Deyrk-0306/ai-pm-portfolio/tree/main/enterprise-ai-pm-playbook) — Reusable triage, HITL, evaluation, and governance frameworks.
 
@@ -33,4 +33,4 @@ Self-hosted runner, regression checks, and Dev / UAT / production isolation.
 
 `HITL` · `LLM Evaluation` · `AI Governance` · `Requirements & Acceptance` · `Stakeholder Alignment` · `NPI / MP`
 
-Engineering discipline. Product thinking. People in the loop.
+> Hospital project source code is internal and not published. This profile shows de-identified case studies, methods and standalone tools.
