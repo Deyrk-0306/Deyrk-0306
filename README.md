@@ -4,11 +4,11 @@
 
 ### Hi, I'm Cheng-Hsiang Yu / 余政襄
 
-**AI Product Manager · Technical PM · CSIE M.S.**
+**Technical PM · AI Solution Architect · CSIE M.S.**
 
-6–7 years in engineering and project delivery, spanning display firmware and healthcare AI. At Cathay General Hospital's AI Center I'm the technical lead on clinical GenAI projects, partnered with a quality-management colleague who works with the clinical teams.
+5+ years of engineering delivery in display firmware, plus a year in healthcare AI. At Cathay General Hospital's AI Center I'm the technical lead on clinical GenAI projects, partnered with a quality-management colleague who works with the clinical teams.
 
-[Portfolio](https://deyrk-0306.github.io/ai-pm-portfolio/) · [Live demo](https://deyrk-0306.github.io/ai-pm-portfolio/prompt-version-diff-tracker/) · [Contact](mailto:a510286@gmail.com)
+[Portfolio](https://deyrk-0306.github.io/ai-pm-portfolio/) · [Prompt Diff Demo](https://deyrk-0306.github.io/ai-pm-portfolio/prompt-version-diff-tracker/) · [Contact](mailto:a510286@gmail.com)
 
 #### Selected work
 
